@@ -1,0 +1,5 @@
+1。创建windows forms(.net framework) C#项目
+2。窗体属性Text=便笺，FormBorderStyle=None(表示窗体去掉边框和标题栏)
+3。Size=300，400（宽，高）
+4。BackColor=255，255，192（米黄色）
+5。TomMost=False（该属性是置顶于所有窗口之上，暂时保持False,后面调整）
